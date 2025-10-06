@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portafolio | Chalton Mercado Laurente</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Devicon (iconos de tecnologías) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css"
+    />
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- HERO -->
+    <header>
+      <canvas id="particles"></canvas>
+      <div class="hero-content" data-aos="fade-up">
+        <img src="assets/soyyo.jpg" alt="Foto de Chalton Mercado" />
+        <h1>Chalton Mercado Laurente</h1>
+        <h5 class="text-light mb-2">Diseñador & Desarrollador de Software</h5>
+        <p>
+          Estudiante del VI ciclo en
+          <strong>Diseño y Desarrollo de Software</strong> en TECSUP. Apasionado
+          por la programación, el diseño web y las soluciones digitales
+          innovadoras.
+        </p>
+
+        <div class="contact-info">
+  <div class="contact-item">
+    <i class="bi bi-geo-alt"></i>
+    <div class="contact-text">
+      <span class="contact-label">Ubicación</span>
+      <span class="contact-value">Ate, Lima, Perú</span>
+    </div>
+  </div>
+  <div class="contact-item">
+    <i class="bi bi-telephone"></i>
+    <div class="contact-text">
+      <span class="contact-label">Teléfono</span>
+      <span class="contact-value">919 597 977</span>
+    </div>
+  </div>
+  <div class="contact-item">
+    <i class="bi bi-envelope"></i>
+    <div class="contact-text">
+      <span class="contact-label">Email</span>
+      <span class="contact-value">chaltonmercado07@gmail.com</span>
+    </div>
+  </div>
+</div>
+
+<div class="socials">
+  <a href="https://www.linkedin.com/in/chalton-mercado-laurente-67bb65217/" target="_blank" title="LinkedIn" class="social-link">
+    <span>LinkedIn</span>
+    <i class="bi bi-linkedin"></i>
+  </a>
+  <a href="https://github.com/cha1ton" target="_blank" title="GitHub" class="social-link">
+    <span>GitHub</span>
+    <i class="bi bi-github"></i>
+  </a>
+</div>
+      </div>
+    </header>
+
+    <!-- PERFIL -->
+    <section id="perfil" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section-title">Perfil Profesional</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="perfil-card text-center">
+              <i class="bi bi-mortarboard"></i>
+              <h5>Educación</h5>
+              <p>
+                <strong>TECSUP</strong><br />Diseño y Desarrollo de Software
+                (2024 – Actualidad)
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="perfil-card text-center">
+              <i class="bi bi-code-slash"></i>
+              <h5>Competencias</h5>
+              <p>
+                Java, Python, JavaScript, SQL<br />React, Next.js, Flutter,
+                Django<br />Excel, Autodesk Fusion, Node.js
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="perfil-card text-center">
+              <i class="bi bi-lightbulb"></i>
+              <h5>Habilidades</h5>
+              <p>
+                Pensamiento analítico<br />Resolución de problemas<br />Trabajo
+                colaborativo
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" data-aos="fade-up">
+      <div class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card proyecto-card">
+              <img src="assets/Alquimoon.png" alt="Alquimoon" />
+              <div class="card-body">
+                <h5>Alquimoon</h5>
+                <p>
+                  Tienda online de computadoras y laptops con diseño responsivo
+                  y moderna experiencia de usuario.
+                </p>
+                <span class="badge bg-primary">PHP</span>
+                <span class="badge bg-danger">Laravel</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card proyecto-card">
+              <img src="assets/TecEats.png" alt="TEC EATS" />
+              <div class="card-body">
+                <h5>TEC EATS</h5>
+                <p>
+                  Plataforma web que conecta estudiantes con restaurantes
+                  locales, centralizando menús y reservas.
+                </p>
+                <span class="badge bg-dark">Django</span>
+                <span class="badge bg-info">React</span>
+                <span class="badge bg-warning text-dark">Flutter</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card proyecto-card">
+              <img src="assets/ServiciosPE.png" alt="ServiciosPE" />
+              <div class="card-body">
+                <h5>ServiciosPE</h5>
+                <p>
+                  Plataforma que ayuda a encotrar servicios o lugares cercanos
+                  en base a tu ubicación integrado con ia.
+                </p>
+                <span class="badge bg-dark">Node</span>
+                <span class="badge bg-info">Next.js</span>
+                <span class="badge bg-warning text-dark">MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section id="tecnologias" data-aos="fade-up">
+      <div class="container text-center">
+        <h2 class="section-title">Tecnologías & Herramientas</h2>
+        <div class="d-flex flex-wrap justify-content-center gap-4">
+          <i class="devicon-java-plain tech-icon"></i>
+          <i class="devicon-python-plain tech-icon"></i>
+          <i class="devicon-javascript-plain tech-icon"></i>
+          <i class="devicon-react-original tech-icon"></i>
+          <i class="devicon-flutter-plain tech-icon"></i>
+          <i class="devicon-nodejs-plain tech-icon"></i>
+          <i class="devicon-django-plain tech-icon"></i>
+          <i class="devicon-php-plain tech-icon"></i>
+          <i class="devicon-laravel-plain tech-icon"></i>
+          <i class="devicon-mysql-plain tech-icon"></i>
+          <i class="devicon-mongodb-plain tech-icon"></i>
+          <i class="devicon-oracle-original tech-icon"></i>
+          <i class="devicon-figma-plain tech-icon"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
